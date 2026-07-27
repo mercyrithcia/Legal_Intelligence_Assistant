@@ -1,0 +1,28 @@
+# Virtual Environment
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment Variables
+.env
+
+# Chroma Database
+chroma_db/
+
+# Models
+models/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.dbgit add .
+data/legal_chunks.csv
+data/legal_text_cleaned.csv
